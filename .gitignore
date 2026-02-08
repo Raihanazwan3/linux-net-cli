@@ -1,0 +1,7 @@
+# Python
+venv/
+_pycache_/
+*.pyc
+
+# OS
+.DS_Store
